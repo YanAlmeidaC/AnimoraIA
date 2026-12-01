@@ -1,0 +1,15 @@
+ANIMORA.IA - SITE CINEMATOGRAFICO 3D (VERSAO 3)
+
+1. Abra esta pasta no Visual Studio Code.
+2. Abra o index.html usando a extensao Live Server.
+3. Para conectar a compra, abra config.js e cole o link REAL da Kiwify em checkoutUrl.
+4. Teste o botao de comprar. Sem link, ele mostrara aviso de configuracao.
+5. Publique esta pasta em um repositorio GitHub e conecte na Vercel.
+   Framework: Other. Build command: vazio. Output directory: vazio ou '.'
+6. O produto completo NAO esta dentro do site; entrega automatica sera feita pela Kiwify.
+
+NOTA: o fundo 3D usa Three.js por CDN. Requer internet para funcionar.
+Se nao estiver disponivel, o visual 3D em CSS e o resto da pagina continuam funcionando.
+O modo de movimento reduzido desliga a camada WebGL.
+
+As imagens de preview sao amostras selecionadas do PDF, nao o PDF inteiro.

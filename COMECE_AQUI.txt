@@ -1,0 +1,16 @@
+ANIMORA.IA - PÁGINA DE VENDAS | EDIÇÃO COMPLETA
+
+1. Abra index.html no navegador para visualizar a página.
+2. Entre no painel Kiwify > Produtos > Da Ideia ao Episódio > Links/Checkout.
+3. Copie o LINK DIRETO E VERDADEIRO do checkout.
+4. Abra config.js e preencha checkoutUrl: "https://pay.kiwify.com.br/SEU_LINK_REAL".
+5. Faça uma compra de teste e confirme a entrega do PDF pela Kiwify.
+6. Publique TODO o conteúdo desta pasta usando Vercel ou Netlify.
+7. Depois de publicar, atualize o campo Página de vendas da Kiwify com a URL real.
+
+IMPORTANTE: o e-book completo NAO está nesta pasta, e deve ficar apenas no
+ambiente protegido da Kiwify. As imagens 'preview' são amostras públicas.
+Sem um checkout configurado, a página mostra um aviso e não cobra ninguém.
+
+Nunca cole senhas nem tokens de API no site.
+Preço publicado: R$ 14,90. Se alterar o preço na Kiwify, atualize o texto no site.

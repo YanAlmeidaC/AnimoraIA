@@ -1,0 +1,14 @@
+ANIMORA.IA - SITE ESTATICO PRONTO PARA VERCEL
+
+ATENCAO: index.html, styles.css, script.js, cinematic.js, config.js e assets/ devem ficar NA RAIZ do repositorio GitHub.
+
+1. Abra esta pasta no VS Code.
+2. Crie um repositorio GitHub e envie o CONTEUDO desta pasta, sem outra pasta envolvendo tudo.
+3. Na Vercel: Framework Preset = Other; Root Directory = ./; Build Command = vazio; Output Directory = configuracao padrao (.).
+4. Se ja havia um projeto com Root Directory = animora_site, altere para ./ antes do deploy.
+5. Em Deployments, faca Redeploy da ultima versao.
+6. Teste /styles.css e /assets/logo.png no dominio final; os dois devem abrir.
+7. Configure o link real de pagamento em config.js antes de vender.
+
+EFEITOS 3D: cinematic.js carrega Three.js por CDN; se a CDN falhar, o site e o checkout devem continuar funcionando.
+NAO publique o arquivo PDF completo na pasta assets: entregue pelo checkout da Kiwify.
